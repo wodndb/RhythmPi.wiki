@@ -1,3 +1,5 @@
+**This project is stopped because I have not raspberry pi now**
+
 Welcome to the RhythmPi wiki!
 
 ## What is RhythmPi?
